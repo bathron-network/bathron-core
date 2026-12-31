@@ -1,7 +1,9 @@
 # Documentation
 
-The BATHRON documentation is **not** maintained in this repository. It has a single
-canonical source, rendered automatically as an mdBook.
+This repository contains historical DMM software. Current explanatory documentation
+is maintained on the website; N's normative specification and evidence are in
+[n-spec](https://github.com/bathron-network/n-spec).
+Project progress is recorded in [STATUS.md](https://github.com/bathron-network/n-spec/blob/main/STATUS.md).
 
 - **Read it:** <https://bathron.org/docs/> — start with <https://bathron.org/docs/overview.html>
 - **Source (edit here):** <https://github.com/bathron-network/bathron-network.github.io/tree/main/docs/src>
